@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(to bottom, #ffe6f0, #ccf2ff);
+}
+
+#game {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: transparent;
+}
+
+#bird {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  top: 200px;
+  left: 100px;
+  border-radius: 50%;
+  background-color: #ff66b2; /* cute pink ball */
+  box-shadow: 0 0 10px #ffccf2;
+}
+
+.pipe {
+  position: absolute;
+  width: 60px;
+  background-color: #88cc88;
+}
+
+.pipe.top {
+  top: 0;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+}
+
+.pipe.bottom {
+  bottom: 0;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+
+#score {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
